@@ -25,20 +25,11 @@ Build and link multiple pages together using <a> tags
 
 Insert images using the <img> tag
 
-Create unordered lists (<ul>)
+Create unordered lists <ul>
 
-Create ordered lists (<ol>)
+Create ordered lists <ol>
 
 Organize files and structure a simple project
 
-📂 Project Structure
-project-folder/
-│── index.html
-│── recipes/
-│   ├── spaghetti.html
-│   └── chicken-burger.html
-└── README.md
-
 🚀 How to View
-
 Open index.html in your browser to explore the recipes.
